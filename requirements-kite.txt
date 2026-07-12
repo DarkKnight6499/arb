@@ -1,0 +1,3 @@
+# Optional: only needed if you enable "kite" in your config.json.
+# pip install -r requirements-kite.txt
+kiteconnect==5.0.1

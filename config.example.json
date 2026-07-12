@@ -1,0 +1,38 @@
+{
+  "schemes": {
+    "NIPPOGOLD.NS": {
+      "ounces_per_unit": 0.000275,
+      "annual_fee_bps": 82.0,
+      "domestic_premium_bps": 1200.0,
+      "calibrated": true
+    },
+    "NIPPOSILVR.NS": {
+      "ounces_per_unit": 0.034,
+      "annual_fee_bps": 71.0,
+      "domestic_premium_bps": 1000.0,
+      "calibrated": true
+    }
+  },
+  "alerts": {
+    "telegram_bot_token": "123456:ABC-your-bot-token",
+    "telegram_chat_id": "123456789",
+    "cooldown_seconds": 900
+  },
+  "kite": {
+    "enabled": false,
+    "api_key": "your-kite-connect-api-key",
+    "access_token": "generated-daily-via-kite-login-subcommand"
+  },
+  "upstox": {
+    "enabled": false,
+    "access_token": "generated-daily-via-upstox-login-subcommand"
+  },
+  "dhan": {
+    "enabled": false,
+    "client_id": "your-dhan-client-id",
+    "access_token": "generated-on-dhan-web-platform-api-access-page"
+  },
+  "nse": {
+    "enabled": false
+  }
+}
